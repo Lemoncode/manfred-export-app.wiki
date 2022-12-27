@@ -4,4 +4,4 @@ Here we are going to document all the findings about the project, plus cross con
 
 # Challenges 
 
-[JSON Rich format text area]()
+[JSON Rich format text area](./jsonrichformat)
