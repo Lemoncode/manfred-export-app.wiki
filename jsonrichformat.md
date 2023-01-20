@@ -3,6 +3,8 @@
 We have chosen code-mirror as the text formatting editor, special takes for each framework
 
 ## Angular
+
+### CodeMirror
 CodeMirror is a code editor component for the web. It can be used in websites to implement a text input field with support for many editing features, and has a rich programming interface to allow further extension.
 
 It can be easily integrated into an Angular application using ngx-codemirror. It's an angular component wrapper for CodeMirror. In these steps, we will go through the steps needed to use CodeMirror with Angular.
