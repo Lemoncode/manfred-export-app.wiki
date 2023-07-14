@@ -8,4 +8,4 @@ Here we are going to document all the findings about the project, plus cross con
 
 # Markdown EJS
 
-How to add a EJS sections
+[How to add a EJS sections](./md2ejs)
