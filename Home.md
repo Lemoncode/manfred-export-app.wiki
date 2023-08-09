@@ -2,6 +2,11 @@
 
 Here we are going to document all the findings about the project, plus cross concerns like folder structure used for the project.
 
+# JSON MAC samples
+
+[Leo Pozas](https://github.com/leonardopoza/manfred-aweisomic-cv)
+[David Bonilla](https://github.com/getmanfred/mac/blob/master/samples/default_sample_ES.json)
+
 # Challenges 
 
 [JSON Rich format text area](./jsonrichformat)
