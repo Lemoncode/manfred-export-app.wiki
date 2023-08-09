@@ -5,6 +5,7 @@ Here we are going to document all the findings about the project, plus cross con
 # JSON MAC samples
 
 [Leo Pozas](https://github.com/leonardopoza/manfred-aweisomic-cv)
+
 [David Bonilla](https://github.com/getmanfred/mac/blob/master/samples/default_sample_ES.json)
 
 # Challenges 
