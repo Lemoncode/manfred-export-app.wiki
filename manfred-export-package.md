@@ -173,6 +173,21 @@ export const exampleFn = () => {
 
 ```
 
+Add dummy spec to avoid CI failure:
+
+_./packages/manfred2html/src/index.spec.ts_
+
+```ts
+// TODO remove this file when implement real tests
+
+describe('TODO: remove this dummy spec', () => {
+  it('should be defined', () => {
+    expect(true).toBeDefined();
+  });
+});
+
+```
+
 Install package in `react app`:
 
 ```bash
