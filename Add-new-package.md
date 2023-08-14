@@ -1,1 +1,0 @@
-# Steps to add a new manfred export package
