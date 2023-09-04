@@ -9,6 +9,8 @@ Here we are going to document all the findings about the project, plus cross con
 
 [David Bonilla](https://github.com/getmanfred/mac/blob/master/samples/default_sample_ES.json)
 
+[Braulio Diez](./braulio-cv)
+
 # Challenges 
 
 [JSON Rich format text area](./jsonrichformat)
